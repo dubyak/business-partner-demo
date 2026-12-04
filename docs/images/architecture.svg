@@ -1,0 +1,138 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 560" width="1120" height="560" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">
+  <defs>
+    <marker id="arrow-teal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="#0F766E"/>
+    </marker>
+    <marker id="arrow-slate" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="#64748B"/>
+    </marker>
+    <filter id="shadow" x="-4%" y="-4%" width="108%" height="112%">
+      <feDropShadow dx="0" dy="3" stdDeviation="6" flood-color="#0F172A" flood-opacity="0.06"/>
+    </filter>
+  </defs>
+
+  <!-- Canvas -->
+  <rect width="1120" height="560" rx="16" fill="#FAF8F3"/>
+  <rect x="1" y="1" width="1118" height="558" rx="15" fill="none" stroke="#E5E0D5" stroke-width="1.5"/>
+
+  <!-- Header -->
+  <text x="44" y="48" font-size="13" font-weight="700" letter-spacing="1.2" fill="#0F766E">MULTI-AGENT ARCHITECTURE</text>
+  <text x="44" y="76" font-size="24" font-weight="700" fill="#18222F">Business Partner AI Demo</text>
+  <text x="44" y="100" font-size="14" fill="#526071">Every chat turn enters the orchestrator, routes to a specialist when needed, and returns one unified reply.</text>
+
+  <!-- Left Card: Browser UI -->
+  <g filter="url(#shadow)">
+    <rect x="44" y="138" width="248" height="278" rx="14" fill="#FFFFFF" stroke="#DDD6C7" stroke-width="1.5"/>
+  </g>
+  <rect x="44" y="138" width="248" height="44" rx="14" fill="#18222F"/>
+  <rect x="44" y="168" width="248" height="14" fill="#18222F"/>
+  <text x="64" y="165" font-size="13" font-weight="700" fill="#FFFFFF">Browser Chat Client</text>
+  <text x="64" y="205" font-size="12" font-weight="600" fill="#0F766E">msme-assistant.html</text>
+
+  <g font-size="13" fill="#334155">
+    <circle cx="70" cy="233" r="3.5" fill="#D97742"/>
+    <text x="84" y="237">English &amp; Spanish chat</text>
+
+    <circle cx="70" cy="264" r="3.5" fill="#D97742"/>
+    <text x="84" y="268">Photo drag-and-drop upload</text>
+
+    <circle cx="70" cy="295" r="3.5" fill="#D97742"/>
+    <text x="84" y="299">Browser voice input</text>
+
+    <circle cx="70" cy="326" r="3.5" fill="#D97742"/>
+    <text x="84" y="330">4 lifecycle demo personas</text>
+
+    <circle cx="70" cy="357" r="3.5" fill="#D97742"/>
+    <text x="84" y="361">Interactive loan offer modal</text>
+  </g>
+  <rect x="64" y="378" width="208" height="24" rx="6" fill="#F1EFEA"/>
+  <text x="168" y="394" text-anchor="middle" font-size="11.5" font-weight="600" fill="#526071">POST /api/chat &amp; /api/documents</text>
+
+  <!-- Arrow UI <-> Orchestrator -->
+  <line x1="296" y1="262" x2="358" y2="262" stroke="#0F766E" stroke-width="2.2" marker-end="url(#arrow-teal)"/>
+  <line x1="362" y1="292" x2="300" y2="292" stroke="#0F766E" stroke-width="2.2" marker-end="url(#arrow-teal)"/>
+  <text x="329" y="251" text-anchor="middle" font-size="11" font-weight="600" fill="#0F766E">turn</text>
+  <text x="329" y="311" text-anchor="middle" font-size="11" font-weight="600" fill="#0F766E">reply</text>
+
+  <!-- Center Card: Orchestrator -->
+  <g filter="url(#shadow)">
+    <rect x="366" y="138" width="276" height="278" rx="14" fill="#FFFFFF" stroke="#0F766E" stroke-width="2"/>
+  </g>
+  <rect x="366" y="138" width="276" height="44" rx="14" fill="#0F766E"/>
+  <rect x="366" y="168" width="276" height="14" fill="#0F766E"/>
+  <text x="386" y="165" font-size="13" font-weight="700" fill="#FFFFFF">Business Partner Orchestrator</text>
+  <text x="386" y="205" font-size="12" font-weight="600" fill="#0F766E">LangGraph node: business_partner</text>
+
+  <g font-size="13" fill="#334155">
+    <text x="386" y="235" font-weight="600" fill="#18222F">1. Context &amp; Vision</text>
+    <text x="386" y="254" font-size="12" fill="#526071">Extracts business profile, financials,</text>
+    <text x="386" y="270" font-size="12" fill="#526071">and Claude Vision photo insights.</text>
+
+    <text x="386" y="302" font-weight="600" fill="#18222F">2. Phase &amp; Specialist Routing</text>
+    <text x="386" y="321" font-size="12" fill="#526071">Tracks onboarding tasks and sets</text>
+    <text x="386" y="337" font-size="12" fill="#526071">next_agent for specialist calls.</text>
+
+    <text x="386" y="369" font-weight="600" fill="#18222F">3. Unified Customer Reply</text>
+    <text x="386" y="388" font-size="12" fill="#526071">Blends specialist outputs into one</text>
+    <text x="386" y="404" font-size="12" fill="#526071">natural response in EN or ES.</text>
+  </g>
+
+  <!-- Routing Lines to Specialists -->
+  <path d="M 642 210 C 684 210, 684 166, 728 166" fill="none" stroke="#0F766E" stroke-width="2" marker-end="url(#arrow-teal)"/>
+  <path d="M 642 254 C 684 254, 684 240, 728 240" fill="none" stroke="#0F766E" stroke-width="2" marker-end="url(#arrow-teal)"/>
+  <path d="M 642 298 C 684 298, 684 314, 728 314" fill="none" stroke="#0F766E" stroke-width="2" marker-end="url(#arrow-teal)"/>
+  <path d="M 642 342 C 684 342, 684 388, 728 388" fill="none" stroke="#0F766E" stroke-width="2" marker-end="url(#arrow-teal)"/>
+
+  <!-- Return Loop dashed indicator -->
+  <path d="M 1076 166 L 1094 166 L 1094 434 L 504 434 L 504 422" fill="none" stroke="#64748B" stroke-width="1.5" stroke-dasharray="5 4" marker-end="url(#arrow-slate)"/>
+  <line x1="1076" y1="240" x2="1094" y2="240" stroke="#64748B" stroke-width="1.5" stroke-dasharray="5 4"/>
+  <line x1="1076" y1="314" x2="1094" y2="314" stroke="#64748B" stroke-width="1.5" stroke-dasharray="5 4"/>
+  <line x1="1076" y1="388" x2="1094" y2="388" stroke="#64748B" stroke-width="1.5" stroke-dasharray="5 4"/>
+  <text x="802" y="451" text-anchor="middle" font-size="11.5" font-weight="600" fill="#64748B">specialist updates shared BusinessPartnerState and returns to orchestrator</text>
+
+  <!-- Right Column: 4 Specialist Cards -->
+  <!-- 1. Document -->
+  <g filter="url(#shadow)">
+    <rect x="736" y="138" width="340" height="60" rx="10" fill="#FFFFFF" stroke="#DDD6C7" stroke-width="1.5"/>
+  </g>
+  <rect x="736" y="138" width="8" height="60" rx="4" fill="#D97742"/>
+  <text x="760" y="162" font-size="14" font-weight="700" fill="#18222F">Document Agent</text>
+  <text x="760" y="182" font-size="11.5" fill="#526071">Bank statements, payslips &amp; fraud signals (KITA)</text>
+
+  <!-- 2. Underwriting -->
+  <g filter="url(#shadow)">
+    <rect x="736" y="210" width="340" height="60" rx="10" fill="#FFFFFF" stroke="#DDD6C7" stroke-width="1.5"/>
+  </g>
+  <rect x="736" y="210" width="8" height="60" rx="4" fill="#0F766E"/>
+  <text x="760" y="234" font-size="14" font-weight="700" fill="#18222F">Underwriting Agent</text>
+  <text x="760" y="254" font-size="11.5" fill="#526071">0-100 risk score, tier, and demo loan offer</text>
+
+  <!-- 3. Servicing -->
+  <g filter="url(#shadow)">
+    <rect x="736" y="282" width="340" height="60" rx="10" fill="#FFFFFF" stroke="#DDD6C7" stroke-width="1.5"/>
+  </g>
+  <rect x="736" y="282" width="8" height="60" rx="4" fill="#2563EB"/>
+  <text x="760" y="306" font-size="14" font-weight="700" fill="#18222F">Servicing Agent</text>
+  <text x="760" y="326" font-size="11.5" fill="#526071">Disbursement, schedules &amp; past-due recovery</text>
+
+  <!-- 4. Coaching -->
+  <g filter="url(#shadow)">
+    <rect x="736" y="354" width="340" height="60" rx="10" fill="#FFFFFF" stroke="#DDD6C7" stroke-width="1.5"/>
+  </g>
+  <rect x="736" y="354" width="8" height="60" rx="4" fill="#7C3AED"/>
+  <text x="760" y="378" font-size="14" font-weight="700" fill="#18222F">Coaching Agent</text>
+  <text x="760" y="398" font-size="11.5" fill="#526071">Actionable tips from profile, photos &amp; goals</text>
+
+  <!-- Bottom Infrastructure Strip -->
+  <rect x="44" y="476" width="1032" height="54" rx="10" fill="#F1EFEA" stroke="#DDD6C7" stroke-width="1.2"/>
+  <text x="70" y="508" font-size="12" font-weight="700" letter-spacing="0.8" fill="#526071">STATE &amp; OBSERVABILITY</text>
+
+  <rect x="270" y="489" width="224" height="28" rx="6" fill="#FFFFFF" stroke="#DDD6C7"/>
+  <text x="382" y="507" text-anchor="middle" font-size="12" font-weight="600" fill="#18222F">LangGraph Checkpointer (SQLite)</text>
+
+  <rect x="514" y="489" width="240" height="28" rx="6" fill="#FFFFFF" stroke="#DDD6C7"/>
+  <text x="634" y="507" text-anchor="middle" font-size="12" font-weight="600" fill="#18222F">Supabase PostgreSQL &amp; Storage</text>
+
+  <rect x="774" y="489" width="276" height="28" rx="6" fill="#FFFFFF" stroke="#DDD6C7"/>
+  <text x="912" y="507" text-anchor="middle" font-size="12" font-weight="600" fill="#18222F">Langfuse / LangSmith Spans &amp; Prompts</text>
+</svg>
